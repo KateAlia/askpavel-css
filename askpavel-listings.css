@@ -1,0 +1,152 @@
+{\rtf1\ansi\ansicpg1251\cocoartf2822
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 /* =========================================================\
+  AskPavel \'97 Partner Color Overrides (Safe Mode)\
+  \uc0\u1052 \u1077 \u1085 \u1103 \u1077 \u1084  \u1090 \u1086 \u1083 \u1100 \u1082 \u1086  \u1094 \u1074 \u1077 \u1090 \u1072  \u1085 \u1072  3 \u1089 \u1090 \u1088 \u1072 \u1085 \u1080 \u1094 \u1072 \u1093 . \u1041 \u1077 \u1079  \u1090 \u1088 \u1086 \u1075 \u1072 \u1085 \u1080 \u1103  layout.\
+  \uc0\u1055 \u1088 \u1080 \u1085 \u1094 \u1080 \u1087 : \u1072 \u1076 \u1088 \u1077 \u1089 \u1085 \u1099 \u1077  \u1079 \u1072 \u1084 \u1077 \u1085 \u1099  \u1087 \u1086  \u1089 \u1090 \u1072 \u1088 \u1099 \u1084  HEX/\u1080 \u1085 \u1083 \u1072 \u1081 \u1085 -\u1089 \u1090 \u1080 \u1083 \u1103 \u1084 .\
+========================================================= */\
+\
+/* ---------- \uc0\u1055 \u1072 \u1083 \u1080 \u1090 \u1088 \u1072  "\u1082 \u1072 \u1082  \u1085 \u1072 \u1076 \u1086 " ---------- */\
+:root\{\
+  --ap-bg:           #F7F7F7;   /* \uc0\u1092 \u1086 \u1085  */\
+  --ap-surface:      #FFFFFF;   /* \uc0\u1082 \u1072 \u1088 \u1090 \u1086 \u1095 \u1082 \u1080  */\
+  --ap-text:         #1C1C1C;   /* \uc0\u1086 \u1089 \u1085 \u1086 \u1074 \u1085 \u1086 \u1081  \u1090 \u1077 \u1082 \u1089 \u1090  */\
+  --ap-muted:        #717171;   /* \uc0\u1074 \u1090 \u1086 \u1088 \u1080 \u1095 \u1085 \u1099 \u1081  \u1090 \u1077 \u1082 \u1089 \u1090  */\
+  --ap-muted-2:      #B5B5B5;   /* \uc0\u1086 \u1095 \u1077 \u1085 \u1100  \u1089 \u1074 \u1077 \u1090 \u1083 \u1099 \u1077  \u1087 \u1086 \u1076 \u1087 \u1080 \u1089 \u1080  (\u1082 \u1072 \u1088 \u1090 \u1086 \u1095 \u1082 \u1072  \u1084 \u1077 \u1085 \u1077 \u1076 \u1078 \u1077 \u1088 \u1072 ) */\
+  --ap-border:       #F7F7F7;   /* \uc0\u1090 \u1086 \u1085 \u1082 \u1080 \u1077  \u1088 \u1072 \u1084 \u1082 \u1080  \u1085 \u1072  \u1089 \u1090 \u1088 .2\'963 */\
+  --ap-border-muted: #717171;   /* \uc0\u1073 \u1086 \u1088 \u1076 \u1077 \u1088 \u1099 /\u1088 \u1072 \u1079 \u1076 \u1077 \u1083 \u1080 \u1090 \u1077 \u1083 \u1080  \u1074  \u1083 \u1080 \u1089 \u1090 \u1080 \u1085 \u1075 \u1077  */\
+  --ap-accent:       #44624C;   /* \uc0\u1073 \u1088 \u1077 \u1085 \u1076  (\u1089 \u1089 \u1099 \u1083 \u1082 \u1080 /\u1094 \u1077 \u1085 \u1072 /\u1075 \u1072 \u1083 \u1086 \u1095 \u1082 \u1080 ) */\
+  --ap-btn:          #44624C;   /* CTA default */\
+  --ap-btn-hover:    #1C1C1C;   /* CTA hover */\
+  --ap-btn-text:     #FFFFFF;\
+\}\
+\
+/* =========================================================\
+   \uc0\u1043 \u1083 \u1086 \u1073 \u1072 \u1083 \u1100 \u1085 \u1099 \u1077  \'ab\u1073 \u1077 \u1079 \u1086 \u1087 \u1072 \u1089 \u1085 \u1099 \u1077 \'bb \u1079 \u1072 \u1084 \u1077 \u1085 \u1099  \u1087 \u1086  \u1080 \u1085 \u1083 \u1072 \u1081 \u1085 \u1072 \u1084 /\u1089 \u1090 \u1080 \u1083 \u1103 \u1084 \
+========================================================= */\
+\
+/* \uc0\u1060 \u1086 \u1085  \u1089 \u1090 \u1072 \u1088 \u1099 \u1081  \u1089 \u1077 \u1088 \u1099 \u1081  \u8594  \u1085 \u1086 \u1074 \u1099 \u1081  */\
+[style*="background: #f8f9fa"],\
+[style*="background:#f8f9fa"],\
+[style*="linear-gradient(0deg,rgba(248,249,250,1)"],\
+[style*="linear-gradient(0deg, #F8F9FA"]\{\
+  background: var(--ap-bg) !important;\
+\}\
+\
+/* \uc0\u1054 \u1089 \u1085 \u1086 \u1074 \u1085 \u1086 \u1081  \u1090 \u1077 \u1082 \u1089 \u1090 : #212A31 \u8594  #1C1C1C */\
+[style*="color: #212a31"], [style*="color:#212a31"]\{ color: var(--ap-text) !important; \}\
+\
+/* \uc0\u1042 \u1090 \u1086 \u1088 \u1080 \u1095 \u1085 \u1099 \u1081 /\u1084 \u1100 \u1102 \u1090 \u1077 \u1076  \u1090 \u1077 \u1082 \u1089 \u1090 : #8D9EAA, #A0B6C5 \u8594  #717171 */\
+[style*="color: #8d9eaa"], [style*="color:#8d9eaa"],\
+[style*="color: #a0b6c5"], [style*="color:#a0b6c5"]\{\
+  color: var(--ap-muted) !important;\
+\}\
+\
+/* \uc0\u1054 \u1095 \u1077 \u1085 \u1100  \u1089 \u1074 \u1077 \u1090 \u1083 \u1099 \u1077  \u1087 \u1086 \u1076 \u1087 \u1080 \u1089 \u1080  (\u1082 \u1072 \u1088 \u1090 \u1086 \u1095 \u1082 \u1072  \u1084 \u1077 \u1085 \u1077 \u1076 \u1078 \u1077 \u1088 \u1072  \u1085 \u1072  \u1089 \u1090 \u1088 .2): #212529BF/#B5B5B5 \u8594  #B5B5B5 */\
+[style*="color: #212529bf"], [style*="color:#212529bf"],\
+[style*="color: #b5b5b5"], [style*="color:#b5b5b5"]\{\
+  color: var(--ap-muted-2) !important;\
+\}\
+\
+/* \uc0\u1057 \u1089 \u1099 \u1083 \u1082 \u1080 /\u1072 \u1082 \u1094 \u1077 \u1085 \u1090 : #0062A9 \u8594  \u1073 \u1088 \u1077 \u1085 \u1076  */\
+[style*="color: #0062a9"], [style*="color:#0062a9"]\{ color: var(--ap-accent) !important; \}\
+[style*="border: 1px solid #0062a9"],\
+[style*="border:1px solid #0062a9"],\
+[style*="border-color: #0062a9"],\
+[style*="border-color:#0062a9"]\{\
+  border-color: var(--ap-accent) !important;\
+\}\
+/* \uc0\u1048 \u1082 \u1086 \u1085 \u1082 \u1080  \u1074  svg \u1089  \u1089 \u1080 \u1085 \u1080 \u1084  \u8594  \u1073 \u1088 \u1077 \u1085 \u1076  */\
+svg [fill="#0062A9"], svg [stroke="#0062A9"]\{\
+  fill: var(--ap-accent) !important; stroke: var(--ap-accent) !important;\
+\}\
+\
+/* \uc0\u1057 \u1074 \u1077 \u1090 \u1083 \u1099 \u1077  \u1082 \u1072 \u1088 \u1090 \u1086 \u1095 \u1085 \u1099 \u1077  \u1088 \u1072 \u1084 \u1082 \u1080 : #F0F0F5 \u8594  #F7F7F7 */\
+[style*="border: 1px solid #f0f0f5"],\
+[style*="border:1px solid #f0f0f5"]\{\
+  border-color: var(--ap-border) !important;\
+\}\
+\
+/* \uc0\u1055 \u1086 \u1083 \u1091 \u1087 \u1088 \u1086 \u1079 \u1088 \u1072 \u1095 \u1085 \u1099 \u1081  \'ab\u1095 \u1105 \u1088 \u1085 \u1099 \u1081 \'bb (\u1086 \u1074 \u1077 \u1088 \u1083 \u1077 \u1080 /\u1090 \u1077 \u1085 \u1080 ) \'97 \u1083 \u1077 \u1075 \u1082 \u1072 \u1103  \u1082 \u1086 \u1088 \u1088 \u1077 \u1082 \u1094 \u1080 \u1103  \u1090 \u1086 \u1085 \u1072  */\
+[style*="rgba(0, 0, 0, 0.25)"]\{ background: rgba(28,28,28,.25) !important; \}\
+\
+/* =========================================================\
+   \uc0\u1057 \u1090 \u1088 \u1072 \u1085 \u1080 \u1094 \u1072  1 \'97 \u1051 \u1080 \u1089 \u1090 \u1080 \u1085 \u1075 \
+========================================================= */\
+\
+/* \uc0\u1055 \u1086 \u1083 \u1086 \u1089 \u1072 -\u1072 \u1082 \u1094 \u1077 \u1085 \u1090  \u1091  \u1079 \u1072 \u1075 \u1086 \u1083 \u1086 \u1074 \u1082 \u1072  \u1082 \u1072 \u1088 \u1090 \u1086 \u1095 \u1082 \u1080 : #0062A9 \u8594  \u1073 \u1088 \u1077 \u1085 \u1076  */\
+[style*="border-left: 5px solid #0062a9"],\
+[style*="border-left:5px solid #0062a9"]\{\
+  border-left-color: var(--ap-accent) !important;\
+\}\
+\
+/* \uc0\u1055 \u1088 \u1072 \u1074 \u1072 \u1103  \u1082 \u1086 \u1083 \u1086 \u1085 \u1082 \u1072  \u1093 \u1072 \u1088 \u1072 \u1082 \u1090 \u1077 \u1088 \u1080 \u1089 \u1090 \u1080 \u1082 : \u1083 \u1077 \u1074 \u1099 \u1081  \u1073 \u1086 \u1088 \u1076 \u1077 \u1088  #A0B6C5 \u8594  #717171 */\
+[style*="border-left: 1px solid #a0b6c5"],\
+[style*="border-left:1px solid #a0b6c5"]\{\
+  border-left-color: var(--ap-border-muted) !important;\
+\}\
+/* \uc0\u1047 \u1072 \u1075 \u1086 \u1083 \u1086 \u1074 \u1082 \u1080  \u1093 \u1072 \u1088 \u1072 \u1082 \u1090 \u1077 \u1088 \u1080 \u1089 \u1090 \u1080 \u1082  (\u1055 \u1051 \u1054 \u1065 \u1040 \u1044 \u1068 /\u1069 \u1058 \u1040 \u1046 \u1053 \u1054 \u1057 \u1058 \u1068 /\u1054 \u1058 \u1044 \u1045 \u1051 \u1050 \u1040 ) \u1095 \u1072 \u1089 \u1090 \u1086  \u1073 \u1099 \u1083 \u1080  \u1089 \u1077 \u1088 \u1099 \u1077  */\
+dt\{ color: var(--ap-muted) !important; \}\
+\
+/* CTA \'93\uc0\u1055 \u1086 \u1076 \u1088 \u1086 \u1073 \u1085 \u1077 \u1077 \'94: \u1073 \u1077 \u1083 \u1072 \u1103  \u1089  \u1089 \u1080 \u1085 \u1077 \u1081  \u1086 \u1073 \u1074 \u1086 \u1076 \u1082 \u1086 \u1081  \u8594  \u1079 \u1077 \u1083 \u1105 \u1085 \u1072 \u1103  \u1079 \u1072 \u1083 \u1080 \u1074 \u1082 \u1072  + \u1095 \u1105 \u1088 \u1085 \u1099 \u1081  hover */\
+a[style*="border: 1px solid #0062a9"],\
+a[style*="border-color: #0062a9"],\
+button[style*="border: 1px solid #0062a9"],\
+button[style*="border-color: #0062a9"]\{\
+  background: var(--ap-btn) !important;\
+  border-color: var(--ap-btn) !important;\
+  color: var(--ap-btn-text) !important;\
+  border-radius: 160px !important;\
+\}\
+a[style*="border: 1px solid #0062a9"]:hover,\
+a[style*="border-color: #0062a9"]:hover,\
+button[style*="border: 1px solid #0062a9"]:hover,\
+button[style*="border-color: #0062a9"]:hover\{\
+  background: var(--ap-btn-hover) !important;\
+  border-color: var(--ap-btn-hover) !important;\
+  color: var(--ap-btn-text) !important;\
+\}\
+\
+/* =========================================================\
+   \uc0\u1057 \u1090 \u1088 \u1072 \u1085 \u1080 \u1094 \u1072  2 \'97 \u1055 \u1086 \u1076 \u1088 \u1086 \u1073 \u1085 \u1086  \u1086  \u1082 \u1086 \u1085 \u1076 \u1086 \
+========================================================= */\
+\
+/* \uc0\u1058 \u1086 \u1087 -\u1085 \u1072 \u1074 \u1080 \u1075 \u1072 \u1094 \u1080 \u1103 : \u1072 \u1082 \u1090 \u1080 \u1074 \u1085 \u1099 \u1081  \u1087 \u1091 \u1085 \u1082 \u1090  \'97 \u1095 \u1105 \u1088 \u1085 \u1099 \u1081  \u1089  \u1085 \u1080 \u1078 \u1085 \u1077 \u1081  \u1083 \u1080 \u1085 \u1080 \u1077 \u1081 ,\
+   \uc0\u1085 \u1077 \u1072 \u1082 \u1090 \u1080 \u1074 \u1085 \u1099 \u1077  \'97 \u1089 \u1077 \u1088 \u1099 \u1077 . (\u1058 \u1086 \u1083 \u1100 \u1082 \u1086  \u1072 \u1076 \u1088 \u1077 \u1089 \u1085 \u1086  \u1087 \u1086  aria-current/\u1082 \u1083 \u1072 \u1089 \u1089 \u1091 ) */\
+nav a[aria-current="page"], nav .is-active\{\
+  color: var(--ap-text) !important;\
+  border-bottom: 2px solid var(--ap-text) !important;\
+\}\
+nav a:not([aria-current="page"]).is-active\{ border-bottom-color: var(--ap-text) !important; \}\
+nav a:not([aria-current="page"])\{ color: var(--ap-muted) !important; \}\
+\
+/* \uc0\u1043 \u1072 \u1083 \u1086 \u1095 \u1082 \u1080 /\'93yes\'94 \u1074  \u1093 \u1072 \u1088 \u1072 \u1082 \u1090 \u1077 \u1088 \u1080 \u1089 \u1090 \u1080 \u1082 \u1072 \u1093  \'97 \u1079 \u1077 \u1083 \u1105 \u1085 \u1099 \u1077  */\
+[style*="color: #198754"], [style*="color:#198754"]\{ color: var(--ap-accent) !important; \}\
+\
+/* \uc0\u1050 \u1086 \u1085 \u1090 \u1072 \u1082 \u1090 \u1099  \u1089 \u1087 \u1088 \u1072 \u1074 \u1072  (\u1090 \u1077 \u1083 /\u1087 \u1086 \u1095 \u1090 \u1072 ) \'97 \u1073 \u1088 \u1077 \u1085 \u1076  */\
+a[href^="tel:"], a[href^="mailto:"]\{ color: var(--ap-accent) !important; \}\
+\
+/* =========================================================\
+   \uc0\u1057 \u1090 \u1088 \u1072 \u1085 \u1080 \u1094 \u1072  3 \'97 \u1055 \u1086 \u1076 \u1088 \u1086 \u1073 \u1085 \u1086  \u1086 \u1073  \u1086 \u1073 \u1098 \u1077 \u1082 \u1090 \u1077 \
+========================================================= */\
+\
+/* \uc0\u1062 \u1077 \u1085 \u1072  \u1074  \u1079 \u1072 \u1075 \u1086 \u1083 \u1086 \u1074 \u1082 \u1077  \u1086 \u1073 \u1098 \u1077 \u1082 \u1090 \u1072  \u8594  \u1079 \u1077 \u1083 \u1105 \u1085 \u1072 \u1103  (\u1072 \u1076 \u1088 \u1077 \u1089 \u1085 \u1086  \u1082  \u1091 \u1079 \u1083 \u1091  \u1089 \u1086  \u1089 \u1090 \u1072 \u1088 \u1099 \u1084  \u1094 \u1074 \u1077 \u1090 \u1086 \u1084 ) */\
+h1 [style*="color: #212a31"],\
+h1 [style*="color:#212a31"]\{\
+  color: var(--ap-accent) !important;\
+\}\
+\
+/* \uc0\u1050 \u1085 \u1086 \u1087 \u1082 \u1080  \'93\u1085 \u1088 \u1072 \u1074 \u1080 \u1090 \u1089 \u1103 /\u1085 \u1077  \u1087 \u1086 \u1076 \u1093 \u1086 \u1076 \u1080 \u1090 \'94 \'97 \u1082 \u1086 \u1085 \u1090 \u1091 \u1088 \u1099  \u1080  \u1080 \u1082 \u1086 \u1085 \u1082 \u1080  \u1074  \u1073 \u1088 \u1077 \u1085 \u1076  */\
+[style*="border: 1px solid #0062a9"],\
+[style*="border:1px solid #0062a9"]\{\
+  border-color: var(--ap-accent) !important;\
+\}\
+button svg [stroke="#0062A9"], button svg [fill="#0062A9"]\{\
+  stroke: var(--ap-accent) !important; fill: var(--ap-accent) !important;\
+\}\
+}
